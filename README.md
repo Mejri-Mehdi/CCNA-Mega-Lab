@@ -526,4 +526,35 @@ R1# show ip nat translations
 
 ---
 
+## 📦 Repository Structure
+
+```text
+CCNA-Mega-Lab/
+│
+├── CCNA Mega Lab.pka                                  # Complete multi-site Packet Tracer enterprise topology
+├── Connections & IPv4 Addresses.xlsx                  # Port-to-port cabling matrix & IPv4 subnetting workbook
+├── Mega Lab Screenshot.png                            # Full dual-site network topology diagram
+├── README.md                                          # Architecture, CLI configurations & verification guide
+└── Enterprise_Telecom_XAI_Security_Center_Report.pdf  # Completed final report (Part 3 — full unified report
+                                                       # covering Part 1, Part 2, and Part 3)
+```
+
+---
+
+## 👨‍💻 Author & Internship Context
+
+* **Author:** Mehdi Mejri
+* **Organization:** Tunisie Telecom
+* **Position:** Intern (Business Immersion Internship — June–July 2026)
+* **Academic Institution:** ESPRIT École d'Ingénieurs (Cloud & Cybersecurity)
+
+### 🔗 Complete Three-Part Project Series
+* **Part 1:** [Telecom-XAI-Security-Center](https://github.com/Mejri-Mehdi/Telecom-XAI-Security-Center) — Unsupervised Isolation Forest & SHAP Threat Detection
+* **Part 2:** [Enterprise-Network-Security-Project](https://github.com/Mejri-Mehdi/Enterprise-Network-Security-Project) — VLAN Segmentation, ROAS & ASA 5505 Firewall
+* **Part 3 (This Repository):** [CCNA-Mega-Lab](https://github.com/Mejri-Mehdi/CCNA-Mega-Lab) — Dual-Stack Resilient Multi-Site Enterprise Infrastructure & Final Unified Report
+
+---
+
 *This CCNA Mega Lab repository serves as a testament to my solid foundation in enterprise switching, dynamic routing protocols, security compliance, network services implementation, and high availability design.*
+
+<p align="center"> <sub>Built with ❤️ and Cisco Packet Tracer by <a href="https://github.com/Mejri-Mehdi">Mejri Mehdi</a></sub> </p>
