@@ -545,7 +545,7 @@ CCNA-Mega-Lab/
 
 * **Author:** Mehdi Mejri
 * **Organization:** Tunisie Telecom
-* **Position:** Intern (Business Immersion Internship — June–July 2026)
+* **Position:** Intern (Business Immersion Internship — 01/06/2026 to 31/07/2026)
 * **Academic Institution:** ESPRIT École d'Ingénieurs (Cloud & Cybersecurity)
 
 ### 🔗 Complete Three-Part Project Series
